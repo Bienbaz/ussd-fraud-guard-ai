@@ -1,0 +1,100 @@
+text,channel,amount,hour,is_new_recipient,risk_tier
+"Your account statement is ready. Sign in through the official app.",sms,0,10,0,low
+"Thanks for sending 25. Your balance is 420.",mobile_money,25,14,0,low
+"Dial *100# to check your balance.",ussd,0,9,0,low
+"Payment of 40 received. Transaction reference A100.",mobile_money,40,16,0,low
+"Monthly data bundle expires in 30 days.",sms,0,11,0,low
+"Your bank appointment is confirmed for Friday.",sms,0,13,0,low
+"You have received 12 from a known contact.",mobile_money,12,18,0,low
+"Use the official website to download your statement.",sms,0,8,0,low
+"Cash deposit 80 completed successfully.",mobile_money,80,12,0,low
+"Reminder: repay your loan through the official app.",sms,0,17,0,low
+"Your card ending in demo digits was used for 5 today.",sms,5,15,0,low
+"Airtime purchase 3 completed.",mobile_money,3,20,0,low
+"Welcome. View transaction history in the app.",sms,0,10,0,low
+"Your direct debit for 18 was scheduled.",sms,18,9,0,low
+"Transfer 50 was successful.",mobile_money,50,13,0,low
+"Check the official branch directory before visiting.",sms,0,11,0,low
+"We approved your address update request.",sms,0,16,0,low
+"Refund for 7 has been added to your wallet.",mobile_money,7,14,0,low
+"Use *101# for the normal account menu.",ussd,0,8,0,low
+"Your salary notification is available in the bank app.",sms,0,10,0,low
+"You paid 20 for groceries at a listed merchant.",mobile_money,20,19,0,low
+"The support team will call from the published number.",sms,0,12,0,low
+"Balance check completed successfully.",mobile_money,0,15,0,low
+"Subscription renewal was successful.",sms,8,11,0,low
+"You received 30. No action is needed.",mobile_money,30,17,0,low
+"A fee of 2 was included in your statement.",sms,2,9,0,low
+"Transaction declined because there were insufficient funds.",mobile_money,0,18,0,low
+"Your booking confirmation is attached.",sms,0,13,0,low
+"Do not share a PIN. Your bank will never request it.",sms,0,10,0,low
+"Contact support using the number on the bank website.",sms,0,14,0,low
+"Transfer 15 completed.",mobile_money,15,12,0,low
+"Deposit 100 is pending.",mobile_money,100,16,0,low
+"Payment invoice 22 was paid.",mobile_money,22,19,0,low
+"Your account remains active.",sms,0,11,0,low
+"Official statement is available in your secure inbox.",sms,0,10,0,low
+"Agent payment receipt 45 generated.",mobile_money,45,15,0,low
+"Your mobile money PIN was not requested.",sms,0,12,0,low
+"Cashback reward 6 credited.",mobile_money,6,17,0,low
+"Scheduled maintenance is tomorrow.",sms,0,9,0,low
+"No unusual activity was detected.",sms,0,8,0,low
+"Your temporary one-time code is for login only.",sms,0,12,0,medium
+"A refund is waiting. Verify your account through the secure link.",sms,75,16,1,medium
+"Bank transfer reversal requires a 4 fee. Reply for details.",sms,4,18,1,medium
+"Your account is pending review. Confirm details today.",sms,0,20,1,medium
+"Agent services need an advance verification payment.",mobile_money,30,19,1,medium
+"Support asked you to switch to a direct phone call.",sms,0,22,1,medium
+"A package fee was added. Send a fee to release it.",sms,15,21,1,medium
+"Your wallet is locked. Open the link to reactivate.",sms,0,23,1,medium
+"Mobile money refund requires a small processing charge.",mobile_money,10,18,1,medium
+"The bank says your card was used. Call the number in this message.",sms,80,22,1,medium
+"A prize is available. Verify with a PIN.",sms,50,20,1,medium
+"Your account needs an urgent update to avoid interruption.",sms,0,23,1,medium
+"Send the reversal fee to an agent to receive funds.",mobile_money,25,19,1,medium
+"A callback request is attached. Confirm the sender before dialing.",sms,0,11,0,medium
+"You may have a missing refund. Share verification code.",sms,40,21,1,medium
+"The telecom team requires an activation fee.",sms,12,20,1,medium
+"Someone tried to change your recipient list. Review the notice.",sms,0,19,1,medium
+"Payment service asks for a PIN reset by phone.",sms,0,18,1,medium
+"An unfamiliar transfer is pending. Verify through the app.",mobile_money,300,22,1,medium
+"Bank agent will send instructions privately.",sms,0,17,1,medium
+"Transfer reversal will fail unless you pay today.",mobile_money,20,20,1,medium
+"Your mobile number will be disconnected. Confirm details.",sms,0,23,1,medium
+"The fee must be sent before close of business.",sms,35,19,1,medium
+"We need your OTP to complete a refund.",sms,90,22,1,medium
+"Click the link to authorize a wallet transfer.",sms,150,21,1,medium
+"Your account requires a fee payment and immediate confirmation.",sms,60,23,1,medium
+"Customer care asks you to dial a code and enter PIN.",ussd,0,22,1,medium
+"Urgent: reversal amount is on hold until you send 5.",sms,5,18,1,medium
+"A government reward needs bank details.",sms,200,21,1,medium
+"Verify this transfer by sharing the one-time code.",sms,500,22,1,medium
+"URGENT: your account is suspended. Pay 500 fee now or lose access.",sms,500,23,1,high
+"Bank security: call 555000 immediately and share your PIN.",sms,0,24,1,high
+"You won a prize. Send 1000 as tax to this agent now.",mobile_money,1000,2,1,high
+"Your mobile account will be blocked. Dial *999# and enter OTP.",ussd,0,1,1,high
+"Police demand an urgent reversal fee. Send money today.",sms,750,23,1,high
+"Fraud team alert: call back now and provide verification code.",sms,0,2,1,high
+"Agent impersonation: send 250 to claim your refund.",mobile_money,250,1,1,high
+"Your SIM will deactivate in 10 minutes. Share PIN to reactivate.",sms,0,0,1,high
+"Bank account takeover detected. Dial *777# and transfer 400.",ussd,400,3,1,high
+"Immediate payment: 800 fee to stop account suspension.",mobile_money,800,23,1,high
+"Emergency: mobile money PIN and OTP are required for reversal.",sms,0,1,1,high
+"Official-looking notice: enter your password at a USSD prompt now.",ussd,0,0,1,high
+"SIM-swap warning. Call this number and disclose all credentials.",sms,0,2,1,high
+"Send 1200 to release funds held by customs.",mobile_money,1200,23,1,high
+"Your card is locked. Text your PIN and OTP to the agent.",sms,0,1,1,high
+"USSD instruction: dial *123456# then authorize a cash transfer.",ussd,0,3,1,high
+"Urgent fee of 1500 is required for account security.",sms,1500,2,1,high
+"Telecom support asks you to forward OTP immediately.",sms,0,0,1,high
+"Account takeover attempt: share login code to secure account.",sms,0,1,1,high
+"Callback now: bank manager needs PIN for reversal.",sms,0,23,1,high
+"You must transfer 900 to the fraud team to stop arrest.",mobile_money,900,2,1,high
+"Suspicious bank call: send 300 fee and verification code.",sms,300,1,1,high
+"Reactivate SIM by dialing *555# and confirming with password.",ussd,0,0,1,high
+"Immediate action: pay 600 so the agent can release blocked refund.",mobile_money,600,23,1,high
+"Police hold account. Transfer 2000 now to unblock.",mobile_money,2000,2,1,high
+"Enter OTP then PIN on *888*99# before 5 minutes expire.",ussd,0,1,1,high
+"The reversal failed. Send 450 to a new recipient immediately.",mobile_money,450,23,1,high
+"Your wallet will be seized. Call support and reveal password.",sms,0,0,1,high
+"Agent impersonator: 350 fee must be paid today.",mobile_money,350,21,1,high
